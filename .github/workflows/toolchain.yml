@@ -9,20 +9,32 @@ permissions:
 jobs:
   diagnostic:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
-      - name: Inspect environment and compiler availability
-        shell: bash
+      - name: Install build dependencies
         run: |
-          set -euxo pipefail
-          uname -a
           sudo apt-get update
-          apt-cache search 'q3map|netradiant|gtkradiant'
-          if apt-cache show q3map2 >/dev/null 2>&1; then
-            sudo apt-get install -y q3map2
-            command -v q3map2
-            ldd "$(command -v q3map2)"
-          else
-            echo 'Q3Map2 package unavailable; upstream toolchain required'
-            exit 1
-          fi
+          sudo apt-get install -y build-essential cmake ninja-build git pkg-config libglib2.0-dev libxml2-dev libjpeg-dev libpng-dev zlib1g-dev libwebp-dev libminizip-dev libgtk2.0-dev libgtkglext1-dev libgl1-mesa-dev libglu1-mesa-dev libx11-dev libxmu-dev libboost-dev qtbase5-dev libqt5opengl5-dev
+      - name: Retrieve upstream source
+        run: |
+          git clone --recursive https://github.com/Garux/netradiant-custom.git upstream
+          git -C upstream rev-parse HEAD | tee upstream-commit.txt
+      - name: Configure and build Q3Map2
+        run: |
+          cmake -S upstream -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+          cmake --build build --target q3map2 --parallel 2
+      - name: Validate binary
+        run: |
+          set -euo pipefail
+          bin=$(find build upstream -type f -name q3map2 -executable -print -quit)
+          test -n "$bin"
+          mkdir -p output
+          cp "$bin" output/q3map2
+          cp upstream-commit.txt output/
+          ldd output/q3map2 | tee output/dependencies.txt
+          ! grep -q 'not found' output/dependencies.txt
+          sha256sum output/q3map2 | tee output/sha256.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: q3map2-linux-diagnostic
+          path: output/
