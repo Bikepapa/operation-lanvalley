@@ -33,7 +33,7 @@ jobs:
           git -C upstream diff
       - name: Configure and build Q3Map2
         run: |
-          make -C upstream -j2 BUILD=release DOWNLOAD_GAMEPACKS=no INSTALL_DLLS=no
+          make -C upstream -j2 BUILD=release DOWNLOAD_GAMEPACKS=no INSTALL_DLLS=no binaries-q3map2
       - name: Validate binary
         run: |
           set -euo pipefail
