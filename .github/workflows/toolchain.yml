@@ -1,0 +1,28 @@
+name: Q3Map2 toolchain diagnostic
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/toolchain.yml'
+permissions:
+  contents: read
+jobs:
+  diagnostic:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Inspect environment and compiler availability
+        shell: bash
+        run: |
+          set -euxo pipefail
+          uname -a
+          sudo apt-get update
+          apt-cache search 'q3map|netradiant|gtkradiant'
+          if apt-cache show q3map2 >/dev/null 2>&1; then
+            sudo apt-get install -y q3map2
+            command -v q3map2
+            ldd "$(command -v q3map2)"
+          else
+            echo 'Q3Map2 package unavailable; upstream toolchain required'
+            exit 1
+          fi
