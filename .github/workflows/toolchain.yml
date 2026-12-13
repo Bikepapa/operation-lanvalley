@@ -19,6 +19,18 @@ jobs:
         run: |
           git clone --recursive https://github.com/Garux/netradiant-custom.git upstream
           git -C upstream rev-parse HEAD | tee upstream-commit.txt
+      - name: Correct explicit vector initialization
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path('upstream/tools/quake3/q3map2/q3map2.h')
+          s = p.read_text()
+          for old, new in [('.xyz{ 0 }', '.xyz = Vector3( 0 )'), ('.st{ 0 }', '.st = Vector2( 0 )'), ('.normal{ 0 }', '.normal = Vector3( 0 )')]:
+              assert s.count(old) == 1, old
+              s = s.replace(old, new)
+          p.write_text(s)
+          PY
+          git -C upstream diff
       - name: Configure and build Q3Map2
         run: |
           make -C upstream -j2 BUILD=release DOWNLOAD_GAMEPACKS=no INSTALL_DLLS=no
