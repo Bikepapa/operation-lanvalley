@@ -45,6 +45,15 @@ jobs:
           ldd output/q3map2 | tee output/dependencies.txt
           ! grep -q 'not found' output/dependencies.txt
           sha256sum output/q3map2 | tee output/sha256.txt
+          mkdir -p output/lib
+          ldd output/q3map2 | awk '/=> \/.*\.so/ {print $3}' | while read -r lib; do
+            case "$(basename "$lib")" in
+              libc.so.*|libm.so.*|libpthread.so.*|libdl.so.*|librt.so.*|ld-linux*) continue ;;
+            esac
+            cp -L "$lib" output/lib/
+          done
+          LD_LIBRARY_PATH="$PWD/output/lib" ldd output/q3map2 | tee output/bundled-dependencies.txt
+          ! grep -q 'not found' output/bundled-dependencies.txt
       - uses: actions/upload-artifact@v6
         with:
           name: q3map2-linux-diagnostic
