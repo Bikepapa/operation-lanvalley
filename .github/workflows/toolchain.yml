@@ -45,7 +45,7 @@ jobs:
           ldd output/q3map2 | tee output/dependencies.txt
           ! grep -q 'not found' output/dependencies.txt
           sha256sum output/q3map2 | tee output/sha256.txt
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: q3map2-linux-diagnostic
           path: output/
