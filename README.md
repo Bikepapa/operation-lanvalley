@@ -11,7 +11,9 @@ Les Alliés ouvrent le barrage de Court, forcent l’entrée de la salle VI$$LAN
 | **R24B12** | `lanvalley_r24b12_test.pk3` | Dernier build de développement. Compilation et contrôle de collision statique documentés. Validation en jeu à faire. |
 | **R23** | `lanvalley_r23.pk3` | Référence de comparaison. Progression et réinitialisation testées sur un client ET: Legacy, en Objective et Stopwatch. |
 
-[Téléchargements GitHub](https://github.com/Bikepapa/operation-lanvalley/releases) · [Installation et commandes](INSTALLATION.md) · [État du projet et tests restants](STATUS.md)
+Les PK3 R23 et R24B12 sont en attente de mise en ligne dans [GitHub Releases](https://github.com/Bikepapa/operation-lanvalley/releases).
+
+[Installation et commandes](INSTALLATION.md) · [État du projet et tests restants](STATUS.md)
 
 ## Développement
 
