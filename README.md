@@ -1,18 +1,20 @@
 # Operation LANVALLEY – Court
 
-Community map for Wolfenstein: Enemy Territory / ET: Legacy.
+Carte communautaire pour **Wolfenstein: Enemy Territory / ET: Legacy**, située à Court, dans le Jura bernois. Le projet vise des parties **Objective** et **Stopwatch** de **12 à 32 joueurs**. La durée configurée dans la carte est de **30 minutes**.
 
-## Roadmap
-- R22: reference baseline.
-- R24-A: reconstruct R23 geometry and village architecture.
-- R24-B: VissLAN and railway station atmosphere.
-- R24-C: competitive balancing and validation.
+Les Alliés ouvrent le barrage de Court, forcent l’entrée de la salle VI$$LAN, puis transportent le routeur jusqu’au dépôt du quai 1. L’Axe défend la progression et peut se redéployer par l’annexe de la gare après le vol.
 
-## Build
-Initial CI milestone: validate Q3Map2 on Linux. Then compile BSP, VIS and LIGHT and run regression checks. No playable release until blocking checks pass.
+## Builds
 
-## Assets
-Do not publish third-party assets without redistribution permission.
+| Version | Fichier | Utilisation |
+| --- | --- | --- |
+| **R24B12** | `lanvalley_r24b12_test.pk3` | Dernier build de développement. Compilation et contrôle de collision statique documentés. Validation en jeu à faire. |
+| **R23** | `lanvalley_r23.pk3` | Référence de comparaison. Progression et réinitialisation testées sur un client ET: Legacy, en Objective et Stopwatch. |
 
-## Release gates
-Preserve 80 spawn positions, objective locks, mission script and Objective/Stopwatch reset. Real multiplayer validation remains required.
+[Téléchargements GitHub](https://github.com/Bikepapa/operation-lanvalley/releases) · [Installation et commandes](INSTALLATION.md) · [État du projet et tests restants](STATUS.md)
+
+## Développement
+
+Le workflow manuel [Q3Map2 toolchain diagnostic](.github/workflows/toolchain.yml) compile et contrôle l’outil Q3Map2 sous Linux. Chaque PK3 de test embarque le BSP compilé, la source MAP et le script de mission correspondant.
+
+Publier uniquement les ressources dont la redistribution est autorisée.
