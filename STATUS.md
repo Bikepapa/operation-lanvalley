@@ -1,6 +1,8 @@
 # État du projet
 
-Actualisé le **14 décembre 2026**. **R23** sert de référence pour les essais en jeu. **R24B12** est le dernier candidat de test identifié.
+Actualisé le **16 décembre 2026**. **R23** sert de référence pour les essais en jeu. **R24B12** est le dernier candidat de test identifié.
+
+Les PK3 et les sources de R23 et R24B12 sont disponibles dans le [dossier Google Drive du projet](https://drive.google.com/drive/folders/1FTKq5tFzRJ4jf2GKox2U3QU_PjyUZFxt?usp=sharing).
 
 ## Progression de la carte
 
