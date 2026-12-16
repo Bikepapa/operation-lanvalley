@@ -4,8 +4,8 @@ Utilise une installation fonctionnelle de Wolfenstein: Enemy Territory ou d’ET
 
 ## Test local
 
-1. Prends le PK3 qui t’a été fourni pour la version à tester. Les fichiers R23 et R24B12 sont en attente de mise en ligne dans [GitHub Releases](https://github.com/Bikepapa/operation-lanvalley/releases).
-2. Ferme le jeu et copie le **PK3 entier** dans le dossier `etmain` utilisé par le jeu. Si le PK3 est fourni dans un ZIP de livraison, extrais le PK3 du ZIP et garde le PK3 intact.
+1. Télécharge le PK3 correspondant à la version à tester dans le [dossier Google Drive du projet](https://drive.google.com/drive/folders/1FTKq5tFzRJ4jf2GKox2U3QU_PjyUZFxt?usp=sharing).
+2. Ferme le jeu et copie le **PK3 entier** dans le dossier `etmain` utilisé par le jeu. Si le téléchargement contient des parties `.001` et `.002`, place-les dans le même dossier et reconstitue le PK3 avant de le copier. Dans 7-Zip File Manager, sélectionne la partie `.001` et choisis **Fichier → Combiner les fichiers**.
 3. Ouvre le jeu, puis sa console. Lance la commande correspondant au BSP contenu dans le PK3.
 
 | PK3 | Commande |
