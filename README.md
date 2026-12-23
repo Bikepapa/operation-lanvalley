@@ -14,7 +14,25 @@ En LAN, copie le même PK3 sur le serveur et sur chaque poste. Si le serveur tou
 
 ## Mission
 
-Les Alliés font sauter le barrage à l’ouest, ouvrent la salle VI$$LAN et volent le routeur. Pour gagner, ils doivent le déposer sur le quai 1, devant le train. L’Axe doit empêcher le dépôt jusqu’à la fin du temps imparti.
+### La Connexion éternelle
+
+Après avoir vaincu le Minotaure et franchi l'Horizon de la Visse Cosmique, les Adorateurs de la Visse se fixèrent un nouvel objectif : coloniser leur Terre promise, **Court, un paisible village du Jura bernois**, et y établir le premier sanctuaire permanent de la Visse.
+
+À l'occasion de la **VI$$LAN XXX**, les Visseurs proclamèrent leur indépendance et jurèrent de ne plus jamais quitter la LAN. Affranchis des contraintes du monde extérieur, ils entendaient bâtir une nouvelle civilisation fondée sur la Foi, la Fraternité et la Connexion éternelle.
+
+Inquiètes de cette sécession, les autorités ordonnèrent aux forces alliées de reprendre le contrôle de Court. Leur mission : dérober le Routeur sacré, couper la Connexion et contraindre les Visseurs à retourner à la vie civile.
+
+Les forces de l'Axe, ayant rallié la cause des Visseurs, prêtèrent serment de protéger leur sanctuaire et leur droit inaliénable de jouer pour l'éternité.
+
+Pour réussir l'invasion de Court, les Alliés devront impérativement compter sur leurs ingénieurs. Ils devront détruire le barrage à l'ouest du village, faire sauter la porte renforcée de la salle VI$$LAN, dérober le Routeur sacré et l'évacuer par le train stationné sur le quai n°1.
+
+Les gardiens de la Visse disposent de trente minutes pour repousser l'envahisseur et préserver leur utopie.
+
+Quant à Baboulinet, son allégeance demeure incertaine. Il aurait été aperçu aux abords du village, au volant d'une Dodge Charger bleu anthracite, réclamant des cigarettes aux soldats des deux camps.
+
+> **LET THE WORLD BURN.**
+>
+> **THE LAN MUST GO ON.**
 
 [![Vue du dessus de toute la carte de Court, du barrage à l’ouest au quai 1 à l’est, en passant par la salle VI$$LAN](images/carte.jpg)](images/carte.jpg)
 
@@ -45,3 +63,9 @@ Laisse la console du serveur ouverte. Dans la console du jeu, remplace `192.168.
 ```
 
 Si tu joues sur le PC qui héberge la partie, utilise `/connect 127.0.0.1:27960`.
+
+## Sources et recompilation
+
+[Télécharger lanvalley_xxx_source.zip](https://github.com/Bikepapa/operation-lanvalley/raw/refs/heads/main/lanvalley_xxx_source.zip) · 8,7 Mo
+
+Le ZIP contient la carte éditable `lanvalley_xxx.map`, le script de mission, les ressources personnalisées et le guide `RECOMPILER.md` avec les commandes manuelles BSP, VIS et LIGHT pour Q3Map2 sous Windows et Linux. Il nécessite les trois PK3 de base du jeu et un compilateur Q3Map2 compatible ET.
