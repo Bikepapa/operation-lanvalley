@@ -34,6 +34,8 @@ Quant à Baboulinet, son allégeance demeure incertaine. Il aurait été aperçu
 >
 > **THE LAN MUST GO ON.**
 
+## Map
+
 [![Vue du dessus de toute la carte de Court, du barrage à l’ouest au quai 1 à l’est, en passant par la salle VI$$LAN](images/carte.jpg)](images/carte.jpg)
 
 ## Lancer un serveur dédié en LAN
