@@ -1,0 +1,44 @@
+2.5.17n-git-82161339
+6 threads
+Q3Map         - v1.0r (c) 1999 Id Software Inc.
+Q3Map (ydnar) - v2.5.17n-git-82161339
+NetRadiant    - v1.6.0n-git-82161339 Dec 13 2026 16:53:04
+Your map saw the pretty lights from q3map2's BFG
+XXX/compiler/q3map2
+VFS Init: XXX/home/.etwolf/etmain/
+VFS Init: XXX/etmain/
+
+--- Vis ---
+merge = true
+Loading XXX/etmain/maps/lanvalley_xxx.bsp
+Loading XXX/etmain/maps/lanvalley_xxx.prt
+  2339 portalclusters
+  8265 numportals
+  7489 numfaces
+   378 leaves merged
+   705 portals merged
+     0 hint portals merged
+ 14967 active portals
+     0 hint portals
+visdatasize:692352
+
+--- BasePortalVis (16530) ---
+0...1...2...3...4...5...6...7...8...9... (1)
+      8 average number of passages per leaf
+    140 MB required passage memory
+
+--- CreatePassages (16530) ---
+0...1...2...3...4...5...6...7...8...9... (3)
+
+--- PassagePortalFlow (16530) ---
+0...1...2...3...4...5...6...7...8...9... (132)
+creating leaf vis...
+Total clusters: 2339
+Total visible clusters: 1650651
+Average clusters visible: 705.71 (30.171%/total)
+  Standard deviation: 342.08 (14.625%/total, 48.474%/avg)
+  Minimum: 26 (1.112%/total, 3.684%/avg)
+  Maximum: 1588 (67.892%/total, 225.022%/avg)
+Writing XXX/etmain/maps/lanvalley_xxx.bsp
+Wrote 8.4 MB (8847824 bytes)
+      137 seconds elapsed

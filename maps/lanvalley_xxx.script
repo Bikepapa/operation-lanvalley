@@ -1,0 +1,106 @@
+game_manager
+{
+    spawn
+    {
+        wm_set_round_timelimit 30
+        wm_set_defending_team 0
+        wm_setwinner 0
+        wait 200
+        setstate spawn_axis_rear invisible
+        setstate spawn_axis_station invisible
+        setautospawn "Allied Start" 1
+        setautospawn "Central Spawn" 0
+    }
+
+    trigger axis_object_stolen
+    {
+        accum 0 abort_if_not_equal 0
+        accum 0 set 1
+        alertentity axis_station_points
+        setstate spawn_axis_station default
+        setautospawn "Annexe sud-est" 0
+        setstate spawn_axis_rear invisible
+        alertentity axis_rear_points
+        wm_announce "Vol du routeur ! L'Axe rejoint l'annexe. Les Allies doivent gagner le quai 1."
+    }
+
+    trigger axis_object_returned
+    {
+        accum 0 abort_if_not_equal 1
+        accum 0 set 0
+        alertentity axis_rear_points
+        setstate spawn_axis_rear default
+        setautospawn "Cour du char" 0
+        setstate spawn_axis_station invisible
+        alertentity axis_station_points
+        wm_announce "Routeur de retour a VissLAN ! L'Axe repart de la cour du char."
+    }
+}
+
+barricade
+{
+    spawn
+    {
+        wait 200
+        constructible_class 3
+    }
+    death
+    {
+        setstate court_roadblock_dressing invisible
+        wm_announce "Passage B ouvert ! Les Allies prennent le centre et attaquent VissLAN."
+        setstate passage_b invisible
+        setdamagable visslan_door 1
+        setstate visslan_door_objective default
+        alertentity axis_rear_points
+        setstate spawn_axis_rear default
+        setautospawn "Cour du char" 0
+        alertentity axis_central_points
+        alertentity allies_central_points
+        alertentity spawn_central
+        setautospawn "Central Spawn" 1
+        setstate spawn_allies_initial invisible
+        alertentity allies_initial_points
+    }
+}
+
+passage_b
+{
+    spawn
+    {
+        wait 200
+        constructible_class 3
+    }
+}
+
+
+visslan_door
+{
+    spawn
+    {
+        wait 200
+        constructible_class 3
+        setdamagable visslan_door 0
+        setstate visslan_door_objective invisible
+    }
+    death
+    {
+        trigger visslan_extract unlock_router
+    }
+}
+
+
+visslan_extract
+{
+    trigger unlock_router
+    {
+        wait 150
+        alertentity visslan_router
+        wm_announce "Porte ouverte ! Prenez le routeur de VissLAN et livrez-le au quai 1."
+    }
+    death
+    {
+        wm_announce "Routeur livre au quai 1. Victoire alliee !"
+        wm_setwinner 1
+        wm_endround
+    }
+}

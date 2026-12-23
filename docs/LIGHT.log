@@ -1,0 +1,216 @@
+2.5.17n-git-82161339
+6 threads
+Q3Map         - v1.0r (c) 1999 Id Software Inc.
+Q3Map (ydnar) - v2.5.17n-git-82161339
+NetRadiant    - v1.6.0n-git-82161339 Dec 13 2026 16:53:04
+Your map saw the pretty lights from q3map2's BFG
+XXX/compiler/q3map2
+VFS Init: XXX/home/.etwolf/etmain/
+VFS Init: XXX/etmain/
+
+--- Light ---
+--- ProcessGameSpecific ---
+ lighting model: wolf
+ lightmap size: 128 x 128 pixels
+ lighting gamma: 1.000000
+ lightmap colorspace: linear
+ texture colorspace: linear
+ _color colorspace: linear
+ lighting compensation: 1.000000
+ lighting exposure: 0.000000
+ lightgrid scale: 1.000000
+ lightgrid ambient scale: 1.000000
+ shader lightstyles hack: enabled
+ patch shadows: disabled
+ deluxemapping: disabled
+--- ProcessCommandLine ---
+Adaptive supersampling enabled with 2 sample(s) per lightmap texel
+Lightmap filtering enabled
+Fast mode enabled for all area lights
+Patch shadow casting enabled
+Dirtmapping enabled
+Dirtmapping depth set to 96.0
+Dirtmapping scale set to 1.5
+No shaderlist.txt found: loading all shaders
+entering scripts/lanvalley_r07_train.shader
+entering scripts/lanvalley_xxx_decor.shader
+entering scripts/court_streets.shader
+entering scripts/lanvalley_r02_barrage.shader
+entering scripts/court_checkpoint_occupation.shader
+entering scripts/court_cover.shader
+entering scripts/lanvalley_r18_village.shader
+entering scripts/visslan_loft.shader
+entering scripts/court_finish.shader
+entering scripts/lanvalley_r19_court.shader
+entering scripts/lanvalley_r06_train.shader
+entering scripts/lanvalley_r09_chandelier.shader
+entering scripts/lanvalley_r08_visslan.shader
+entering scripts/lanvalley_r03_details.shader
+entering scripts/lanvalley_v0280_materials.shader
+entering scripts/station_platform.shader
+entering scripts/visslan_standards.shader
+entering scripts/lanvalley_r17_couverts.shader
+entering scripts/lanvalley_v0280.shader
+entering scripts/lanvalley_xxx_commandmap.shader
+entering scripts/court_village.shader
+entering scripts/lanvalley_r16_entree.shader
+entering scripts/lanvalley_r13_entree.shader
+entering scripts/lanvalley_v0280_horizon.shader
+entering scripts/lanvalley_r05_station.shader
+entering scripts/court_municipal_face_v26.shader
+entering scripts/lanvalley_r01_materials.shader
+entering scripts/lanvalley_route.shader
+entering scripts/visslan_interior.shader
+entering scripts/lanvalley_r10_rempart.shader
+entering scripts/_unsorted.shader
+entering scripts/xlab_wall.shader
+entering scripts/xlab_props.shader
+entering scripts/xlab_door.shader
+entering scripts/wood.shader
+entering scripts/villa_sd.shader
+entering scripts/village.shader
+entering scripts/ui_assets2.shader
+entering scripts/ui_assets.shader
+entering scripts/tree.shader
+entering scripts/town_wood.shader
+entering scripts/town_window.shader
+entering scripts/town_wall.shader
+entering scripts/town_roof.shader
+entering scripts/town_props.shader
+entering scripts/tobruk_windows_sd.shader
+entering scripts/tobruk_wall_sd.shader
+entering scripts/textures.shader
+entering scripts/terrain.shader
+entering scripts/temperate_sd.shader
+entering scripts/swf.shader
+entering scripts/stone.shader
+entering scripts/sprites.shader
+entering scripts/snow_sd.shader
+entering scripts/snow.shader
+entering scripts/skies_sd.shader
+entering scripts/skies.shader
+entering scripts/siwa_skyboxes_sd.shader
+entering scripts/siwa_props_sd.shader
+entering scripts/siwa_fx_sd.shader
+entering scripts/shadows.shader
+entering scripts/sfx.shader
+entering scripts/seawall_wall.shader
+entering scripts/rubble.shader
+entering scripts/rock.shader
+entering scripts/railway_sd.shader
+entering scripts/railgun_props.shader
+entering scripts/radar.shader
+entering scripts/props_sd.shader
+entering scripts/props.shader
+entering scripts/mp_wurzburg.shader
+entering scripts/mp_siwa.shader
+entering scripts/mp_seawall.shader
+entering scripts/mp_rocket.shader
+entering scripts/mp_railgun.shader
+entering scripts/mp_guns.shader
+entering scripts/mp_goldrush.shader
+entering scripts/models_weapons2.shader
+entering scripts/models_shards.shader
+entering scripts/models_players.shader
+entering scripts/models_multiplayer.shader
+entering scripts/models_mapobjects.shader
+entering scripts/models_furniture.shader
+entering scripts/models_foliage.shader
+entering scripts/models_ammo.shader
+entering scripts/miltary_wall.shader
+entering scripts/miltary_trim.shader
+entering scripts/miltary_door.shader
+entering scripts/metal_misc.shader
+entering scripts/metals_sd.shader
+entering scripts/mapfx.shader
+entering scripts/liquids_sd.shader
+entering scripts/liquids.shader
+entering scripts/lights.shader
+entering scripts/levelshots.shader
+entering scripts/icons.shader
+entering scripts/goldrush.shader
+entering scripts/gfx_misc.shader
+entering scripts/gfx_limbo.shader
+entering scripts/gfx_hud.shader
+entering scripts/gfx_damage.shader
+entering scripts/gfx_clipboard.shader
+entering scripts/gfx_2d.shader
+entering scripts/fueldump.shader
+entering scripts/factory_sd.shader
+entering scripts/egypt_wood_sd.shader
+entering scripts/egypt_windows_sd.shader
+entering scripts/egypt_walls_sd.shader
+entering scripts/egypt_trim_sd.shader
+entering scripts/egypt_rock_sd.shader
+entering scripts/egypt_props_sd.shader
+entering scripts/egypt_floor_sd.shader
+entering scripts/egypt_door_sd.shader
+entering scripts/eerie.shader
+entering scripts/doors.shader
+entering scripts/decals.shader
+entering scripts/common.shader
+entering scripts/chat_wood.shader
+entering scripts/chat_window.shader
+entering scripts/chateau.shader
+entering scripts/chat.shader
+entering scripts/castle_wood.shader
+entering scripts/castle_window.shader
+entering scripts/castle_floor.shader
+entering scripts/castle_door.shader
+entering scripts/bunker_sd.shader
+entering scripts/blimp.shader
+entering scripts/bbmodels_mapobjects.shader
+entering scripts/battery_wall.shader
+entering scripts/battery.shader
+entering scripts/awf_props.shader
+entering scripts/assault_rock.shader
+entering scripts/assault.shader
+entering scripts/alpha_sd.shader
+entering scripts/alpha.shader
+Loading XXX/etmain/maps/lanvalley_xxx.bsp
+entering XXX/etmain/maps/lanvalley_xxx.srf
+entering XXX/etmain/maps/lanvalley_xxx.map
+--- SetupGrid ---
+Grid size = { 64, 64, 128 }
+    90585 grid points
+       60 point lights
+        0 spotlights
+        0 diffuse (area) lights
+        1 sun/sky lights
+       60 total lights
+        1 culled lights
+--- TraceGrid ---
+0...1...2...3...4...5...6...7...8...9... (2)
+183 x 99 x 5 = 90585 grid
+--- MapRawLightmap ---
+0...1...2...3...4...5...6...7...8...9... (0)
+   719281 luxels
+   477732 luxels mapped
+    81080 luxels occluded
+--- DirtyRawLightmap ---
+0...1...2...3...4...5...6...7...8...9... (3)
+--- FloodlightRawLightmap ---
+0...1...2...3...4...5...6...7...8...9... (0)
+        0 custom lightmaps floodlighted
+       60 total lights
+        0 culled lights
+--- IlluminateRawLightmap ---
+0...1...2...3...4...5...6...7...8...9... (0)
+   718470 luxels illuminated
+--- IlluminateVertexes ---
+0...1...2...3...4...5...6...7...8...9... (4)
+    90047 vertexes illuminated
+--- StoreSurfaceLightmaps ---
+Subsampling...0.collapsing...1.sorting...0.allocating...0.storing...0.projecting...0.done.
+   632871 luxels used
+   638976 luxels stored (99.04 percent efficiency)
+     3604 solid surface lightmaps
+     4807 identical surface lightmaps, using 59130 luxels
+        0 vertex forced surfaces
+        0 vertex approximated surfaces
+       39 BSP lightmaps
+       39 total lightmaps
+      350 unique lightmap/shader combinations
+Writing XXX/etmain/maps/lanvalley_xxx.bsp
+Wrote 11.0 MB (11489516 bytes)
+       18 seconds elapsed
